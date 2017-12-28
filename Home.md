@@ -25,6 +25,19 @@
 ## Python
     1. Декоратор
     2. Генератор
+    3. Модули
+        i. Collections
+            * defaultdict
+            * Counter
+            * namedtuple
+        ii. Itertools
+            * groupby
+            * chain
+            * izip_longest
+        iii. Copy
+            * функция copy
+            * функция deepcopy
+            _Почитать про разницу поверхностного и глубокого копирования_
 
 ## Алгоритмы
     1. Бинарный поиск
