@@ -6,12 +6,12 @@
         * LIKE
         * UNION/INTERSECT
         * JOIN, LEFT JOIN, RIGHT JOIN
-        * Аггрегация (MAX, MIN, SUM, COUNT,)
+        * Аггрегация (MAX, MIN, SUM, COUNT,...)
         * GROUP BY
         * HAVING
         * Подзапросы и ANY/ALL
     2. Как устроены индексы/какие виды бывают?
-    3. Порешать задачи с сайта http://sql-ex.ru
+    3. Порешать задачи с сайта http://sql-ex.ru (разбор некоторых задач [тут](http://www.sql-tutorial.ru/ru/book_computers_database.html))
 
 ## Структуры данных
     1. Массив
